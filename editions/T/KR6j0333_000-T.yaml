@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0333/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大樂金剛薩埵修行成就儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1119.xml
+    old_id: T20n1119
+hash: sha256:f1ab4a28d88155f4d7b39a368a7db89f5a80a61ce576cd873a00832e6a347f0b

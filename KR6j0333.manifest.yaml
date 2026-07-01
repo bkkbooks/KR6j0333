@@ -1,0 +1,47 @@
+canonical_identifier: bkk:krp/KR6j0333/v1
+canonical_location: https://kanripo.org/bkk/KR6j0333/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大樂金剛薩埵修行成就儀軌
+  identifiers:
+    alt_id:
+    - T20n1119
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1119.xml
+    old_id: T20n1119
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0333_000.yaml, hash: 'sha256:f1ab4a28d88155f4d7b39a368a7db89f5a80a61ce576cd873a00832e6a347f0b'}
+  - {seq: 1, filename: KR6j0333_001.yaml, hash: 'sha256:cb3d8d7d998007d636532af876c9ac440be877959e5667d3d51d7d4be46e416f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0333_001.markers.yaml, hash: 'sha256:e09b24ff8c50d7db0ab1a9a39047f37e19df6d63dec435acfa9cf8951cd80932'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0333_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5776
+  label: '大樂金剛薩埵修行成就儀軌
+
+    一卷出吉祥勝初教王瑜伽經'
+  type: juan
+  level: 1
+hash: sha256:11992d707652bb70728a571b6ec00a2a22041719ee7741c8c816e2f9b5259fad
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
