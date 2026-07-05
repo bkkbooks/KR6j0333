@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0333_000.yaml, hash: 'sha256:f1ab4a28d88155f4d7b39a368a7db89f5a80a61ce576cd873a00832e6a347f0b'}
-  - {seq: 1, filename: KR6j0333_001.yaml, hash: 'sha256:cb3d8d7d998007d636532af876c9ac440be877959e5667d3d51d7d4be46e416f'}
+  - {seq: 1, filename: KR6j0333_001.yaml, hash: 'sha256:fda886f5073866fa13c7e1e4430c39b8d0a11d0080dd204602eae48d7350e37a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0333_001.markers.yaml, hash: 'sha256:e09b24ff8c50d7db0ab1a9a39047f37e19df6d63dec435acfa9cf8951cd80932'}
+  - {seq: 0, role: markers, filename: assets/KR6j0333_000.markers.yaml, hash: 'sha256:ac950bc00f8d32890a50594374c0b314c9833304117ab95f7863dd7fc59d5acd'}
+  - {seq: 1, role: markers, filename: assets/KR6j0333_001.markers.yaml, hash: 'sha256:4e3642efaef68c2da4e29fb07bd1b79c55776773626388947d59c1d9b93bcd2a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -41,7 +42,4 @@ table_of_contents:
     一卷出吉祥勝初教王瑜伽經'
   type: juan
   level: 1
-hash: sha256:11992d707652bb70728a571b6ec00a2a22041719ee7741c8c816e2f9b5259fad
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:71f2fd007754ed709c079e7be31877391ee706c7012bffd4fbe9fd1ea17f781b
