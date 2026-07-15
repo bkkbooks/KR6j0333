@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0333/v1
 canonical_location: https://kanripo.org/bkk/KR6j0333/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大樂金剛薩埵修行成就儀軌
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0333_000.yaml, hash: 'sha256:f1ab4a28d88155f4d7b39a368a7db89f5a80a61ce576cd873a00832e6a347f0b'}
-  - {seq: 1, filename: KR6j0333_001.yaml, hash: 'sha256:fda886f5073866fa13c7e1e4430c39b8d0a11d0080dd204602eae48d7350e37a'}
+  - {seq: 1, filename: KR6j0333_001.yaml, hash: 'sha256:c13371e21bede5f739ca6fae787ac95e83be23dcd5f935e19ace5868ed89803b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0333_000.markers.yaml, hash: 'sha256:ac950bc00f8d32890a50594374c0b314c9833304117ab95f7863dd7fc59d5acd'}
-  - {seq: 1, role: markers, filename: assets/KR6j0333_001.markers.yaml, hash: 'sha256:4e3642efaef68c2da4e29fb07bd1b79c55776773626388947d59c1d9b93bcd2a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0333_001.markers.yaml, hash: 'sha256:c53cee7559b8bdd65c2008fff27a93facaaf18097ecdb5d4a0f997aab7b63e2e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,4 +42,7 @@ table_of_contents:
     一卷出吉祥勝初教王瑜伽經'
   type: juan
   level: 1
-hash: sha256:71f2fd007754ed709c079e7be31877391ee706c7012bffd4fbe9fd1ea17f781b
+hash: sha256:a6e78c4056ecb4a39bef995470cfeaa1ab661368028c5768c5a36fa35943d1df
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
